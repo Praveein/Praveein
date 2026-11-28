@@ -12,11 +12,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **M.Tech in Artificial Intelligence** from the **Indian Institute of Science (IISc)** (2026) and **B.Tech** from **IIT Madras** (2020)[cite: 1].
-- 🤖 Focused on **Agentic AI, LLM architectures, Deep Learning on Edge Devices, Computer Vision, and Speech Processing**[cite: 1].
-- ⚡ Strong foundation in **embedded systems, power electronics, and hardware-software co-design** from prior engineering roles at Jaguar Land Rover and Bajaj Auto[cite: 1].
-- 🏆 **NTSE Awardee**, **KVPY Fellow**, **JEE Advanced AIR 2086**, and **CAT 99.71%iler** (admitted to IIM Ahmedabad & IIM Bangalore)[cite: 1].
-- 🌐 Languages: **English, Tamil, Hindi, Japanese**[cite: 1].
+- 🎓 **M.Tech in Artificial Intelligence** from the **Indian Institute of Science (IISc)** (2026) and **B.Tech** from **IIT Madras** (2020).
+- 🤖 Focused on **Agentic AI, LLM architectures, Deep Learning on Edge Devices, Computer Vision, and Speech Processing**.
+- ⚡ Strong foundation in **embedded systems, power electronics, and hardware-software co-design** from prior engineering roles at Jaguar Land Rover and Bajaj Auto.
+- 🏆 **NTSE Awardee**, **KVPY Fellow**, **JEE Advanced AIR 2086**, and **CAT 99.71%iler** (admitted to IIM Ahmedabad & IIM Bangalore)
+- 🌐 Languages: **English, Tamil, Hindi, Japanese**.
 
 ---
 
