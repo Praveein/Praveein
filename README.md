@@ -1,114 +1,86 @@
-Hi there, I'm Praveein Kumar 👋
+<div align="center">
 
-AI Engineer & Researcher | M.Tech in AI (IISc) & B.Tech (IIT Madras)
+# Hi there, I'm Praveein Kumar 👋
+### M.Tech in Artificial Intelligence (IISc) | B.Tech (IIT Madras)
 
-👨‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveein-kumar-a7731b12a/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Praveein)
 
-I am an AI engineer and researcher pursuing/completing my M.Tech in Artificial Intelligence at the Indian Institute of Science (IISc), following a B.Tech from the Indian Institute of Technology Madras (IITM). My work spans Agentic AI systems, LLM architectures, edge-AI workload profiling, computer vision, and speech processing—backed by industry experience in automotive systems and industrial predictive analytics.
+</div>
 
-🔭 Focus Areas: Agentic AI Workflows, LLM Fine-tuning & RAG Systems, Edge AI Optimization, Computer Vision & Speech Deep Learning
+---
 
-🌱 Currently exploring: Scalable DNN training on accelerated edge devices, custom LLM architectures, and industrial anomaly detection
+## 👨‍💻 About Me
 
-💬 Ask me about: Deep Learning, LLMs & RAG, Edge Systems Profiling, Python, C/C++, React, and Hardware/Embedded Systems
+- 🎓 **M.Tech in Artificial Intelligence** from the **Indian Institute of Science (IISc)** (2026) and **B.Tech** from **IIT Madras** (2020)[cite: 1].
+- 🤖 Focused on **Agentic AI, LLM architectures, Deep Learning on Edge Devices, Computer Vision, and Speech Processing**[cite: 1].
+- ⚡ Strong foundation in **embedded systems, power electronics, and hardware-software co-design** from prior engineering roles at Jaguar Land Rover and Bajaj Auto[cite: 1].
+- 🏆 **NTSE Awardee**, **KVPY Fellow**, **JEE Advanced AIR 2086**, and **CAT 99.71%iler** (admitted to IIM Ahmedabad & IIM Bangalore)[cite: 1].
+- 🌐 Languages: **English, Tamil, Hindi, Japanese**[cite: 1].
 
-📍 Location: India
+---
 
-🗣️ Languages: English, Tamil, Hindi, Japanese
+## 🛠️ Tech Stack & Skills
 
-⚡ Interests: Chess, Fitness, Cricket, Philosophy, Video Games, Movies
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-008080?style=for-the-badge&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logoColor=white)
 
-🛠️ Tech Stack & Skills
+### Frameworks, AI & Cloud
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-Programming & Hardware Description Languages
+---
 
-Frameworks & Web
+## 🚀 Featured Projects
 
-AI, ML & Data
+| Project | Description | Tech & Domain |
+| :--- | :--- | :--- |
+| **StutterX Speech Classifier** | Built a convolution-free, Transformer-based deep learning architecture to classify stuttered speech using 2D Mel-Spectrogram visualizations and attention-based feature representations. | `Transformers` `Audio ML` `Deep Learning` |
+| **Power-Train Edge Device Profiler** | Developed generalizable time and power prediction models to optimize DNN training on accelerated edge devices, enabling transfer learning across new DNN workloads *(IISc DS 256)*. | `Edge AI` `Transfer Learning` `Systems` |
+| **Fast Lane Detection Model** | Designed and implemented a U-Net-based CNN for high-speed vehicle lane detection, benchmarking accuracy and latency against conventional image processing pipelines *(IISc E9 241)*. | `Computer Vision` `U-Net` `CNN` |
+| **Transportation Truck Digital Twin** | Designed a conceptual architecture and physical miniature model of a transportation truck digital twin to prevent transit theft. **Ranked Top 25 out of 75,000** in the TCS Digital Twin Competition. | `Digital Twin` `IoT` `System Design` |
 
-LLMs & RAG • Agentic AI • Computer Vision • Speech Processing • Tableau
+---
 
-Cloud & Engineering
+## 💼 Experience & Internships
 
+- **Agentic AI Application Developer Intern** — *Tecnod8* *(May 2025 – Aug 2025)*
+  - Built a PLC anomaly detection and predictive analytics system; fine-tuned LLMs for RAG-based chatbots and contributed to LLM architecture design for IndiaAI.
+- **Graduate Electrical Engineer** — *Jaguar Land Rover* *(Sep 2020 – Jun 2021)*
+  - Developed a Power Factor Correction (PFC) unit for electric transmissions; conducted FET failure debugging, circuit simulation, and hardware implementation.
+- **Electrical Engineer Trainee** — *Bajaj Auto Ltd* *(May 2019 – Jul 2019)*
+  - Built an embedded test-pattern generator to simulate and analyze automotive ECUs, implementing real-time vehicle control unit simulation and inverse signal interpretation for prototype EVs[cite: 1].
 
+---
 
+## 🎓 Education
 
-Embedded Systems • ECU Simulation
+- **Master of Technology (M.Tech) in Artificial Intelligence** — *Indian Institute of Science (IISc), Bengaluru* *(2026)*
+- **Bachelor of Technology (B.Tech)** — *Indian Institute of Technology Madras (IITM)* *(2020)*[cite: 1]
 
-💼 Experience & Internships
+---
 
-Agentic AI Application Developer Intern | Tecnod8
+## 🏆 Achievements & Leadership
 
-May 2025 – Aug 2025
+- **National & Academic Honors:** NTSE Scholar (2014), KVPY National Fellow (2014, 2015), JEE Advanced AIR 2086 (2016), BITSAT Score 375 (2016), CAT 99.71 Percentile with admission offers from IIM Ahmedabad & IIM Bangalore (2022).
+- **Leadership & Campus Roles (IIT Madras):** Manager at *Institute Branding Cell*; Coordinator for *Saarang Media Team* (managed ₹14L+ filmography equipment) and *Shaastra Envisage* (built a live dynamic projection mapping system); Subcommittee Member for *Inter-IIT Sports Meet 2018*[cite: 1].
 
-Built a PLC anomaly detection system and predictive analytics pipeline for industrial telemetry.
+---
 
-Fine-tuned Large Language Models (LLMs) for a RAG-based chatbot and contributed to designing LLM architectures for IndiaAI.
+<div align="center">
 
-Graduate Electrical Engineer | Jaguar Land Rover
+![Praveein's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Praveein&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Praveein&layout=compact&theme=tokyonight&hide_border=true)
 
-Sep 2020 – Jun 2021
-
-Worked on developing a Power Factor Correction (PFC) unit for electric vehicle transmission systems.
-
-Conducted debugging, failure analysis, and simulation of FET failures and hardware implementation.
-
-Electrical Engineer Trainee | Bajaj Auto Ltd
-
-May 2019 – Jul 2019
-
-Developed an embedded system to generate vehicle signal test patterns for simulating and analyzing automotive ECUs, implementing inverse interpretation to reconstruct signals from databases.
-
-Implemented real-time vehicle control unit (VCU) simulation with hands-on exposure to prototype electric vehicles.
-
-🚀 Featured Projects
-
-Project
-
-Description
-
-Domain & Tech
-
-StutterX Speech Classifier
-
-Convolution-free Transformer-based deep learning model to classify stuttered speech using 2D Mel-Spectrogram visualizations and attention-based feature representations.
-
-Deep Learning, Transformers, Audio/Speech
-
-Power-Train Edge Device Profiler
-
-Built generalizable time and power prediction models to optimize DNN training on accelerated edge devices via transfer learning for unseen DNN workloads (IISc DS 256 — Prof. Yogesh Simmhan).
-
-Edge AI, Scalable Systems, Python
-
-Fast Lane Detection Model
-
-Designed and implemented a U-Net-based CNN for real-time vehicle lane detection and benchmarked performance against conventional image processing pipelines (IISc E9 241 — Prof. Rajiv Soundararajan).
-
-Computer Vision, U-Net, Image Processing
-
-Transportation Truck Digital Twin
-
-Ideated and built a miniature Digital Twin prototype for cargo theft prevention; ranked Top 25 out of 75,000 participants in the Tata Consultancy Services (TCS) Digital Twin competition.
-
-IoT, Digital Twin, Systems
-
-🎓 Education
-
-Master of Technology (M.Tech) in Artificial Intelligence — Indian Institute of Science (IISc) (2026) | CGPA: 6.80
-
-Bachelor of Technology (B.Tech) — Indian Institute of Technology Madras (IITM) (2020) | CGPA: 7.54
-
-🏆 Highlights & Achievements
-
-CAT 2022: Secured 99.71 percentile overall, earning admission offers to IIM Ahmedabad and IIM Bangalore.
-
-KVPY Fellow: Awarded the prestigious Kishore Vaigyanik Protsahan Yojana National Fellowship (2014, 2015).
-
-NTSE Scholar: National Talent Search Examination Awardee (2014).
-
-Competitive Exams: Secured AIR 2086 in JEE Advanced (2016) and 375 marks in BITSAT (2016).
-
-Leadership (IIT Madras): Manager for Institute Branding Cell; Coordinator for Shaastra Envisage & Techno Entertainment Club (built live dynamic projection mapping systems); Coordinator for Saarang Media Team; Subcommittee member for Inter IIT Sports Meet 2018.
-
-📊 GitHub Activity
+</div>
